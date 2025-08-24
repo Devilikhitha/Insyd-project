@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: insyd-notify-backend
+    runtime: node
+    plan: free
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: PORT
+        value: 4000
+    buildCommand: "npm install"
+    startCommand: "npm start"
